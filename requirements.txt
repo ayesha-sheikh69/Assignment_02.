@@ -18,3 +18,6 @@ langchain-core==0.1.53            # what langchain 0.1.20 resolves to
 langchain-text-splitters==0.0.2   # what langchain 0.1.20 resolves to
 langchain-google-genai==1.0.4     # last 1.x line that works with langchain-core 0.1.x and pydantic v1
 pypdf==4.2.0                      # used by PyPDFLoader
+langchain-huggingface
+sentence-transformers
+faiss-cpu
